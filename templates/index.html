@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Raj | Portfolio</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-name">Raj</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Hi, I'm <span>Raj</span></h1>
+    <p>Software Developer &amp; AI Enthusiast</p>
+    <a href="#projects" class="btn">See My Work</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a passionate software developer with a deep interest in artificial intelligence
+      and machine learning. I love building intelligent applications that solve real-world
+      problems, and I'm currently exploring the world of LLMs and the Claude API.
+    </p>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-header">
+          <div>
+            <h3>Biomedical Engineer</h3>
+            <span class="company">National Defence — Government of Canada</span>
+          </div>
+          <span class="timeline-date">Previous Role</span>
+        </div>
+        <p class="timeline-desc">
+          Worked as a Biomedical Engineer for the National Defence branch of the Government of Canada,
+          supporting the maintenance, evaluation, and integration of medical equipment and technologies
+          within a defence context. Collaborated with multidisciplinary teams to ensure the safety,
+          reliability, and performance of biomedical systems.
+        </p>
+        <div class="skills-grid" style="margin-top: 1rem;">
+          <div class="skill">Biomedical Engineering</div>
+          <div class="skill">Medical Devices</div>
+          <div class="skill">Systems Integration</div>
+          <div class="skill">Technical Analysis</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill">Python</div>
+      <div class="skill">Flask</div>
+      <div class="skill">Claude API</div>
+      <div class="skill">LLMs</div>
+      <div class="skill">Machine Learning</div>
+      <div class="skill">REST APIs</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="card">
+        <h3>Portfolio Chatbot</h3>
+        <p>A personal portfolio site with an AI-powered chatbot built using Flask and the Claude API.</p>
+        <span class="tag">Python</span>
+        <span class="tag">Flask</span>
+        <span class="tag">Claude API</span>
+      </div>
+      <div class="card">
+        <h3>LLM Engineering</h3>
+        <p>Working through an LLM engineering course — building summarizers, scrapers, and AI tools.</p>
+        <span class="tag">Python</span>
+        <span class="tag">OpenAI</span>
+        <span class="tag">Ollama</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Interested in working together? Reach out!</p>
+    <a href="mailto:raj@example.com" class="btn">Email Me</a>
+  </section>
+
+  <!-- CHATBOT WIDGET -->
+  <div id="chat-toggle" onclick="toggleChat()">💬</div>
+
+  <div id="chat-window">
+    <div id="chat-header">
+      <span>Ask about Raj</span>
+      <button onclick="toggleChat()">✕</button>
+    </div>
+    <div id="chat-messages">
+      <div class="msg bot">Hi! Ask me anything about Raj 👋</div>
+    </div>
+    <div id="chat-input-area">
+      <input id="chat-input" type="text" placeholder="Type a message..." onkeydown="if(event.key==='Enter') sendMessage()" />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
